@@ -12,8 +12,9 @@ For local testing, I think it's probably accurate that it's easier to pass an ob
 Let's discuss possible changes to the programming model here.
 
 Some observations:
-1) There are some possible solutions that use the openwhisk npm module.
-2) whisk.done(), async(), etc. are due to be deprecated with Node 6 shortly.
+
+1. There are some possible solutions that use the openwhisk npm module.
+2. whisk.done(), async(), etc. are due to be deprecated with Node 6 shortly.
 
 I think that comparing to other _serverless_ architectures is important because it improves the understanding and adoption of openwhisk.
 
