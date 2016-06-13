@@ -14,7 +14,16 @@ Let's discuss possible changes to the programming model here.
 
 Note that whisk.done(), async(), etc. are due to be deprecated with Node 6 shortly.
 
-# Possible solutions
+# Possible designs
+
+### A.  Add a second parameter to actions, called ```context``` which holds system-like environment bindings.
+
+Pros:
+* Similar to the competitors listed below.
+* Keeps the action looking like a pure function.
+
+Cons:
+* Breaks composition for local testing of actions.   Can no longer test a sequence with ```f(g(x))```
 
 # Related work
 
