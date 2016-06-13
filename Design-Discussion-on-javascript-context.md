@@ -1,4 +1,5 @@
 
+# Problem Statement
 
 @domdom82, @csantanapr and @tuler have observed that our current javascript programming model's 'whisk' object probably makes local debugging of javascript actions more difficult than it need be.
 
@@ -20,7 +21,9 @@ I think that comparing to other _serverless_ architectures is important because 
 
 Regarding the callback, I agree that #56 is very welcome, especially for modern node runtimes.
 
-### Comparing to AWS Lambda
+# Related work
+
+### AWS Lambda
 AWS tweaked the programming model in the node 4.3 runtime, as opposed to the 0.10 runtime.
 Currently the function prototype is:
 
@@ -29,9 +32,7 @@ http://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-handler.html
 
 The [Context](http://docs.aws.amazon.com/lambda/latest/dg/nodejs-prog-model-context.html) object holds metadata of the function and about the execution environment, including auth.
 
-The user has to call `callback(error, result)`, so it's async-only.
-
-### Comparing to Google Cloud Function
+### Google Cloud Function
 
 Google requires the user to package it's function as a npm module. The function prototype is:
 `function (context, data)`
@@ -40,7 +41,7 @@ https://cloud.google.com/functions/writing
 The `context` provides methods for function termination, `context.done`, much like openwhisk.
 `Data` is the event.
 
-### Comparing to Microsoft Azure Function
+### Microsoft Azure Function
 
 Azure's function prototype is event shorter:
 `function(context)`
