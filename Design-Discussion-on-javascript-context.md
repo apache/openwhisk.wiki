@@ -12,6 +12,7 @@ Let's discuss possible changes to the programming model here.
 
 Some observations:
 1) There are some possible solutions that use the openwhisk npm module.
+2) whisk.done(), async(), etc. are due to be deprecated with Node 6 shortly.
 
 I think that comparing to other _serverless_ architectures is important because it improves the understanding and adoption of openwhisk.
 
@@ -46,6 +47,4 @@ https://azure.microsoft.com/en-us/documentation/articles/functions-reference-nod
 You end execution with `context.done`. You get event data also from the `context` object.
 
 
-
-2) whisk.done(), async(), etc. are due to be deprecated with Node 6 shortly.
 
