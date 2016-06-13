@@ -25,6 +25,26 @@ Pros:
 Cons:
 * Breaks composition for local testing of actions.   Can no longer test a sequence with ```f(g(x))```
 
+### B. Use a npm module to expose a static object similar to our current ```whisk``` object.
+
+e.g.
+
+```
+var whisk = require('openwhiskaction')
+
+fuction a(...) {
+    var x = whisk.getAuthKey();
+}
+
+Pros:
+* No change to function signature -- allows composition in local testing
+
+Cons:
+* Need to import the module.
+
+Minor points: the current npm openwhisk package is intended for clients and provides whisk.invoke, whisk.createAction, etc.    I'm imagining a separate npm package here 'openwhiskaction' which is intended to run only in an action, but not a client.   So methods list whisk.getAuthKey go in openwhiskaction, but not openwhisk.
+```
+
 # Related work
 
 ### AWS Lambda
