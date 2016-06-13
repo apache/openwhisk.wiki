@@ -35,6 +35,7 @@ var whisk = require('openwhiskaction')
 fuction a(...) {
     var x = whisk.getAuthKey();
 }
+```
 
 Pros:
 * No change to function signature -- allows composition in local testing
