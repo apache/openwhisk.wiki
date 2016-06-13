@@ -3,8 +3,9 @@
 @domdom82, @csantanapr and @tuler have observed that our current javascript programming model's 'whisk' object probably makes local debugging of javascript actions more difficult than it need be.
 
 To review, the 'whisk' object currently serves two purposes:
-1. It holds environment bindings such as "auth key" and "action name"
-2. It encapsulates some functions such as whisk.done(), whisk.async(), and whisk.invoke()
+
+   1. It holds environment bindings such as "auth key" and "action name"
+   2. It encapsulates some functions such as whisk.done(), whisk.async(), and whisk.invoke()
 
 For local testing, I think it's probably accurate that it's easier to pass an object to a function than arrange for a global 'whisk' object to be in scope.
 
