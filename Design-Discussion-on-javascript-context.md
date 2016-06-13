@@ -44,7 +44,6 @@ Cons:
 * Need to import the module.
 
 Minor points: the current npm openwhisk package is intended for clients and provides whisk.invoke, whisk.createAction, etc.    I'm imagining a separate npm package here 'openwhiskaction' which is intended to run only in an action, but not a client.   So methods list whisk.getAuthKey go in openwhiskaction, but not openwhisk.
-```
 
 # Related work
 
