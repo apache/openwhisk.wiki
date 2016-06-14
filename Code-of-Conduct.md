@@ -49,7 +49,7 @@ Failing to follow the community guidelines as described in this document carries
 
 * Andreas Nauerz - @andreas.nauerz
 * Rodric Rabbah - @rr
-* Carlos Santana - @csantana
+* Carlos Santana - @csantanapr
 * Markus Thoemmes - @markus.thoemmes
 
 *The role of the moderators is to be an unbiased mediator, they will not moderate or edit anything written in the Slack unless it is required as a result of a discussed dispute.*
