@@ -1,6 +1,6 @@
 *This policy is a "living" document, and subject to refinement and expansion in the future.*
 
-This is the Code of Conduct for our [**OpenWhisk Slack channel on dwOpen**](https://dwopen.slack.com/messages/openwhisk/)
+This is the Code of Conduct for our [**OpenWhisk Slack channel on dWOpen**](https://dwopen.slack.com/messages/openwhisk/)
 
 In addition of the [Apache Foundation Code of Conduct](http://www.apache.org/foundation/policies/conduct.html) the following also applies to this Slack community:
 
