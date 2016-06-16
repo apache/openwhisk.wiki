@@ -1,5 +1,3 @@
-# Contributing using Git
-
 ## Working with hooks
 
 The continuous integration builds enforce certain coding conventions. For instance, if you push code containing tabs, your build will fail immediately with the message:
