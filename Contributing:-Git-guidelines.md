@@ -190,21 +190,22 @@ Merging pull requests is primarily a mechanical process. Before merging, confirm
   2. GitHub conveniently sets up a reference for pull requests. This means that contrary to what some parts of the Internet will have you believe, you don't need to add a new remote for every different developer who submits a pull request. Assuming you want to merge in pull request number 18, do the following:
 
     ```
-    git fetch upstream pull/18/head:pr-18
+    PR=18
+    git fetch upstream pull/$PR/head:"pr-$PR"
     ```
 
     This will checkout all the commits in the pull request into a local branch called `pr-18` (that name is arbitrary).
 
-  3. Since you're still in `master`, you can try `git merge --ff-only pr-18`. If this works, you're done and all you have to do is `git push upstream master`. GitHub automatically closes the pull request for you as it detects that all commits have been merged in.
+  3. Since you're still in `master`, you can try `git merge --ff-only "pr-$PR"`. If this works, you're done and all you have to do is `git push upstream master`. GitHub automatically closes the pull request for you as it detects that all commits have been merged in.
 
   4. If the pull request was not constructed on top of `upstream/master` or if it had since diverged, 3. above will fail with `Not possible to fast-forward, aborting.`. You should rebase the branch:
 
     ```
-    git checkout pr-18
+    git checkout "pr-$PR"
     git rebase master
     # (fix conflicts, or ask requester to rebase themselves and update the pull request if too complex)
     git checkout master
-    git merge --ff-only pr-18
+    git merge --ff-only "pr-$PR"
     git push upstream master
     ```
 
