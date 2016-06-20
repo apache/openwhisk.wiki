@@ -105,7 +105,7 @@ describe('MyAction Unit Test', function() {
     // create context instance with environment properies stored in a .json file
     var context = new WskContext('./whiskproperties.json');
 
-    var params = {'nickname': 'Ooma Loompa'};
+    var params = {'nickname': 'Oompa Loompa'};
 
     var myAction = require('./myWhiskAction.js'); // the file name here is not by convention
 
