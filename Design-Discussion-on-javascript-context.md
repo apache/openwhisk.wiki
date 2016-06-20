@@ -59,7 +59,7 @@ In this case a single `context` parameter is passed by the system. This paramete
 #### sync case
 
 ```javascript
-module.exports = function(context) {
+module.exports = function(params, context) {
   // just return the data
   return {'data': 'This is my result.'};
 };
