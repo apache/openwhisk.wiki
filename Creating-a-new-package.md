@@ -6,10 +6,8 @@ actions/YourNewAction.js
 feeds/YourNewFeed.js
 feeds/TriggerProvider/
 tests/src/YourNewPackage.scala
-tests/credentials.json           # credentials stored in free format json (i.e. Slack AuthURL, Github Token, etc..)
+tests/credentials.json           # credentials stored using VCAP_SERVICES Cloud Foundry format, but can be use with none Cloud Foundry services (i.e. Slack, Github, etc..)
 tests/credentials.json.enc
-tests/vcap_services.json         # credentials stored using VCAP Clound Foundry format   
-tests/vcap_services.json.enc
 tools/travis/build.sh
 README.md
 LICENSE.md
