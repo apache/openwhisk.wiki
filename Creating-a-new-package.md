@@ -1,19 +1,42 @@
 ## Package Structure
+```
 install.sh
 uninstall.sh
 actions/YourNewAction.js
 feeds/YourNewFeed.js
 feeds/TriggerProvider/
 tests/src/YourNewPackage.scala
-tests/src/resouces/credentials.json
+tests/credentials.json
 tools/travis/build.sh
 README.md
 LICENSE.md
 CONTRIBUTING.md
+.gitignore #ignore `tests/credentials.json`
+.travis.yml
+```
 
 ## Install 
+```
 ./install.sh $APIHOST $AUTH $WSK_CLI
+```
 
 ## Uninstall
+```
 ./uninstall.sh $APIHOST $AUTH $WSK_CLI
+```
+
+## Test
+- Add your any credentials required for the test cases in `tests/credentials.json`
+- Install the package
+- Run the test cases
+  ```
+  gradlew tests:test
+  ```
+
+## Travis CI
+To protect credentials encrypt the contents of `tests/credentials.json` into `tests/credentials.json.enc`.
+
+Then checking into source control `credentials.json.enc`
+
+In `.travis.yml` decrypt content of `credentials.json.enc` into `credentials.json`.
 
