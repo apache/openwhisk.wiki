@@ -6,13 +6,15 @@ actions/YourNewAction.js
 feeds/YourNewFeed.js
 feeds/TriggerProvider/
 tests/src/YourNewPackage.scala
-tests/credentials.json
+tests/credentials.json           # credentials stored in free format json (i.e. Slack AuthURL, Github Token, etc..)
 tests/credentials.json.enc
+tests/vcap_services.json         # credentials stored using VCAP Clound Foundry format   
+tests/vcap_services.json.enc
 tools/travis/build.sh
 README.md
 LICENSE.md
 CONTRIBUTING.md
-.gitignore #ignore `tests/credentials.json`
+.gitignore                       #ignore `tests/credentials.json` `tests/vcap_services.json`
 .travis.yml
 ```
 
