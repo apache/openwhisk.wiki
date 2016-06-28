@@ -7,6 +7,7 @@ feeds/YourNewFeed.js
 feeds/TriggerProvider/
 tests/src/YourNewPackage.scala
 tests/credentials.json
+tests/credentials.json.enc
 tools/travis/build.sh
 README.md
 LICENSE.md
