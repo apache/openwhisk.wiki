@@ -1,10 +1,6 @@
-# API Description (Swagger file)
+API Description (Swagger file)
+Action parameter mapping specification (Swagger extension)
+API Gateway Controller Payload (Swagger file)
+API Gateway Controller API
 
-
-# Action parameter mapping specification (Swagger extension)
-
-
-# APU Gateway Controller Payload (Swagger file)
-
-# API Gateway Controller API
 
