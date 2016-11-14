@@ -24,7 +24,7 @@ If you want to follow or participate in the discussion of the proposal, you can 
 * [https://lists.apache.org/list.html?general@incubator.apache.org](https://lists.apache.org/list.html?general@incubator.apache.org)
 
 Specifically, the OpenWhisk proposal thread is titled "[DISCUSS] OpenWhisk Proposal" with this link:
-* [DISCUSS] OpenWhisk Proposal](https://lists.apache.org/thread.html/f6f3cc20b4ff04b95393a89a1c936bc42c6042adb0a9a5ab8bf5bdb6@%3Cgeneral.incubator.apache.org%3E)
+* [[DISCUSS] OpenWhisk Proposal](https://lists.apache.org/thread.html/f6f3cc20b4ff04b95393a89a1c936bc42c6042adb0a9a5ab8bf5bdb6@%3Cgeneral.incubator.apache.org%3E)
 
 Please support OpenWhisk if you would like to see us officially an ASF Incubator project!
 
