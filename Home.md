@@ -16,3 +16,12 @@ You can ask questions and chat with the developers of OpenWhisk at our slack cha
 ## Design Proposals
 * [Design Discussion on javascript context](https://github.com/openwhisk/openwhisk/wiki/Design-Discussion-on-javascript-context)
 
+## Apache Software Foundation (ASF)
+OpenWhisk is being proposed as an ASF Incubator project. You can find the proposal on the the Apache Incubator Wiki here:
+* [https://wiki.apache.org/incubator/OpenWhiskProposal](https://wiki.apache.org/incubator/OpenWhiskProposal)
+
+If you want to follow or participate in the discussion of the proposal, you can do so by subscribing to the Apache mailing list __general@incubator.apache.org__.  For convenience you can use this link as weill:
+* [https://lists.apache.org/list.html?general@incubator.apache.org](https://lists.apache.org/list.html?general@incubator.apache.org)
+
+Please support OpenWhisk if you would like to see us officially an ASF Incubator project!
+
