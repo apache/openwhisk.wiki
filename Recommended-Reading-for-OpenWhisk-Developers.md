@@ -3,7 +3,7 @@
 * [Learn Git in 20 minutes](https://www.youtube.com/watch?v=Y9XZQO1n_7c)
 * [Longer introduction to Git](https://www.youtube.com/watch?v=ZDR433b0HJY)
 * [How to avoid merge commits](http://kernowsoul.com/blog/2012/06/20/4-ways-to-avoid-merge-commits-in-git/)
-* [Our Git how-tows](https://github.com/apache/incubator-openwhisk/wiki/Contributing:-Git-guidelines)
+* [Our Git how-to](https://github.com/apache/incubator-openwhisk/wiki/Contributing:-Git-guidelines)
 
 **Scala**
 * [Scala tutorials](http://www.scala-lang.org/documentation/)
