@@ -10,6 +10,7 @@
 * [Scala by example](http://www.scala-lang.org/docu/files/ScalaByExample.pdf)
 * [Scala vs. Java comparison](http://www.toptal.com/scala/why-should-i-learn-scala)
 * [Scala for Java Devs](http://docs.scala-lang.org/tutorials/scala-for-java-programmers.html)
+* ["Effective Scala" Guide](http://twitter.github.io/effectivescala/)
 
 **Docker**
 * [Docker intro, fundamentals and operations](https://training.docker.com/introduction-to-docker)
