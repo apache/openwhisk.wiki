@@ -2,7 +2,7 @@
 
 ### scancode
 
-The continuous integration (CI) builds enforce certain coding conventions using a code scanning utility. For instance, if you push code containing tabs, trailing whitespace or missing Apache License headers your build will fail immediately with on of the following messages:
+The continuous integration (CI) builds enforce certain coding conventions using a code scanning utility. For instance, if you push code containing tabs, trailing whitespace or missing Apache License headers your build will fail immediately with one of the following messages:
 
 ```
 Scan detected 3 error(s) in 1 file(s):
@@ -12,7 +12,7 @@ Scan detected 3 error(s) in 1 file(s):
       27: line has trailing whitespaces.
 ```
 
-To make sure this never happens to you, you can run the same tests on your local machine every time you commit changes. To do this you install a [pre-commit hook](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) as follows:
+To make sure this never happens to you, you can run the same tests on your local machine every time you commit changes. 
 
 1. Clone the OpenWhisk utilities project repo.:
 ```
@@ -25,7 +25,7 @@ $ python ./incubator-openwhisk-utilities/scancode/scanCode.py $ROOTDIR
 ```
 _* This of course assumes you invoke the utility from the the directory where you cloned the utilities project repo. in step 1._
 
-3. If your project repo. is new or does not run scancode yet, you can choose to create a "pre-commit" hook as follows:
+3. If your project repo. is new or does not run scancode yet, you can choose to create a [pre-commit hook](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) hook as follows:
 ```
 printf '#!/usr/bin/env bash'"python ./incubator-openwhisk-utilities/scancode/scanCode.py .\n" >> .git/hooks/pre-commit ; chmod u+x .git/hooks/pre-commit
 ```
