@@ -1,16 +1,37 @@
 ## Working with hooks
 
-The continuous integration builds enforce certain coding conventions. For instance, if you push code containing tabs, your build will fail immediately with the message:
+### scancode
 
-> ERROR: Code convention violated: Found a tab in...
+The continuous integration (CI) builds enforce certain coding conventions using a code scanning utility. For instance, if you push code containing tabs, trailing whitespace or missing Apache License headers your build will fail immediately with on of the following messages:
+
+```
+Scan detected 3 error(s) in 1 file(s):
+  [./mycodepath/sourcecode.go]:
+       1: file does not include required license header.
+      18: line contains tabs.
+      27: line has trailing whitespaces.
+```
 
 To make sure this never happens to you, you can run the same tests on your local machine every time you commit changes. To do this you install a [pre-commit hook](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) as follows:
 
+1. Clone the OpenWhisk utilities project repo.:
 ```
-printf '#!/usr/bin/env bash'"\npython ./tools/build/scanCode.py .\n" >> .git/hooks/pre-commit ; chmod u+x .git/hooks/pre-commit
+git clone https://github.com/apache/incubator-openwhisk-utilities.git
 ```
 
-(run the command above from the root OpenWhisk directory). This will run the checks _before you can even type in a commit message_. Note that this is a locally-installed hook, so if you check out the repository again, you need to reinstall it.
+2. Run the scancode utility against the root directory of your project (or subdirectory where your code changes live). Here is how you would do so from Bash *:
+```
+$ python ./incubator-openwhisk-utilities/scancode/scanCode.py $ROOTDIR
+```
+_* This of course assumes you invoke the utility from the the directory where you cloned the utilities project repo. in step 1._
+
+3. If your project repo. is new or does not run scancode yet, you can choose to create a "pre-commit" hook as follows:
+```
+printf '#!/usr/bin/env bash'"python ./incubator-openwhisk-utilities/scancode/scanCode.py .\n" >> .git/hooks/pre-commit ; chmod u+x .git/hooks/pre-commit
+```
+
+For full documentation on the scancode utility, please reference its README:
+[https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode](https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode)
 
 ## Work with forks
 
