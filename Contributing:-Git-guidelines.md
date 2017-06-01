@@ -33,7 +33,7 @@ $ python ./incubator-openwhisk-utilities/scancode/scanCode.py $ROOTDIR
 
 3. If your project repo. is new or does not run scancode yet, you can choose to create a [pre-commit hook](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) hook as follows (*):
 ```
-printf '#!/usr/bin/env bash'"python ./incubator-openwhisk-utilities/scancode/scanCode.py .\n" >> .git/hooks/pre-commit ; chmod u+x .git/hooks/pre-commit
+$ printf '#!/usr/bin/env bash'"python ./incubator-openwhisk-utilities/scancode/scanCode.py .\n" >> .git/hooks/pre-commit ; chmod u+x .git/hooks/pre-commit
 ```
 
 For full documentation on the scancode utility, please reference its README:
