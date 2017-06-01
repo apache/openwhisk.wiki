@@ -45,18 +45,18 @@ For full documentation on the scancode utility, please reference its README:
 
 The instructions assume that the merger has set up a git remote with the name `upstream` to the root repository. We show next how to achieve this for the openwhisk Open Source repository. Concretely, you achieve this as follows:
 
-  1. In GitHub, fork `openwhisk/openwhisk` to `yourname/openwhisk`.
+  1. In GitHub, fork `apache/incubator-openwhisk` to `yourname/incubator-openwhisk`.
 
   2. Checkout your fork:
 
     ```
-    git clone git@github.com:yourname/openwhisk
+    git clone git@github.com:yourname/incubator-openwhisk
     ```
 
-  3. Add remote:
+  3. Add upstream remote:
 
     ```
-    git remote add upstream git@github.com:openwhisk/openwhisk
+    git remote add upstream git@github.com:apache/incubator-openwhisk
     git fetch --all
     ```
 
