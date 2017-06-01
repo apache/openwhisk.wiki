@@ -20,7 +20,7 @@ Scan detected 3 error(s) in 1 file(s):
 
 To make sure this never happens to you, you can run the same tests on your local machine every time you commit changes. 
 
-1. Clone the OpenWhisk utilities project repo. (Bash):
+1. Clone the OpenWhisk utilities project repo.:
 ```
 $ git clone https://github.com/apache/incubator-openwhisk-utilities.git
 ```
