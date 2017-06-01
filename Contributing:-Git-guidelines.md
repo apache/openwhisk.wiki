@@ -31,7 +31,7 @@ $ git clone https://github.com/apache/incubator-openwhisk-utilities.git
 $ python ./incubator-openwhisk-utilities/scancode/scanCode.py $ROOTDIR
 ```
 
-3. If your project repo. is new or does not run scancode yet, you can choose to create a "pre-build" Bash script that can be included in your Travis CI integration that includes code similar to Step 1 and 2.  You can invoke this script within the ".travis.yml" file as part of the _setup_ step or early in your _build_ step
+3. If your project repo. is new or does not run scancode yet, you can choose to create a "pre-build" Bash script that can be included in your Travis CI integration that includes code similar to Step 1 and 2.  You can invoke this script within the ".travis.yml" file early in your _install_ or _build_ scripts.
 
 For full documentation on the scancode utility, please reference its README:
 [https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode](https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode)
