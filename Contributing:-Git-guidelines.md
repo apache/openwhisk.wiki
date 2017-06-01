@@ -6,13 +6,13 @@ The continuous integration (CI) builds enforce certain coding conventions using 
 
 If you "push" code that follows all conventions, you will see the message:
 ```
-Scanning files starting at [_./mycodepath/_]...
+Scanning files starting at [__./mycodepath/__]...
 All checks passed.
 ```
 However, if you push code containing tabs, trailing whitespace or missing Apache License headers, your build will fail immediately with one of the following messages:
 ```
 Scan detected 3 error(s) in 1 file(s):
-  [_./mycodepath/sourcecode.go_]:
+  [__./mycodepath/sourcecode.go__]:
        1: file does not include required license header.
       18: line contains tabs.
       27: line has trailing whitespaces.
