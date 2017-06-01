@@ -25,21 +25,19 @@ To make sure this never happens to you, you can run the same tests on your local
 $ git clone https://github.com/apache/incubator-openwhisk-utilities.git
 ```
 
-2. Run the scancode utility against the root directory of your project or subdirectory where your code changes live (*):
+2. Run the scancode utility against the root directory of your project or subdirectory where your code changes live:
 ```
 # Invoke Python utility (works with either Python 2 or 3)
 $ python ./incubator-openwhisk-utilities/scancode/scanCode.py $ROOTDIR
 ```
 
-3. If your project repo. is new or does not run scancode yet, you can choose to create a [pre-commit hook](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) hook as follows (*):
+3. If your project repo. is new or does not run scancode yet, you can choose to create a [pre-commit hook](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) hook as follows:
 ```
 $ printf '#!/usr/bin/env bash'"python ./incubator-openwhisk-utilities/scancode/scanCode.py .\n" >> .git/hooks/pre-commit ; chmod u+x .git/hooks/pre-commit
 ```
 
 For full documentation on the scancode utility, please reference its README:
 [https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode](https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode)
-
-_* This of course assumes you invoke the utility from the the directory where you cloned the utilities project repo. in step 1._
 
 ## Work with forks
 
