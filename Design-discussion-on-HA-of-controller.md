@@ -27,6 +27,9 @@ The benefit of this solution is, that the additional controllers will not be use
 The main changes in this step are that tids that are generated are unique (system wide), that the controller gets an index and that additional controllers are deployed, if multiple controllers are defined within ansible.
 I already opened a PR with these changes: https://github.com/apache/incubator-openwhisk/pull/2205
 
+In this solution will be still the risk, that controller0 is not reachable by nginx, because of network hiccups. Then there will be the risk, that controller1 is used and that the cache is not consistent across both computers, after switching back to the active controller.
+But I think the benefit of having a fallback if the first controller crashes is bigger, because it avoids downtimes.
+
 ## Share cache across controllers
 
 The next step will be, to evaluate how to share the cache across all controllers.
@@ -34,9 +37,9 @@ The first thing I will try, will be using redis.
 Redis would be a great solution for us, because api-gw and some providers use it as well.
 But we have to evaluate, if it is fast enough and if it can handle enough load.
 
-Another good idea here would be a combination of a redis cache and an inmemory-cache in each controller. These two caches have to be synced. This could increase the cache-read durations.
+Another good idea here would be a combination of a redis cache and an in-memory-cache in each controller. These two caches have to be synced. This could increase the cache-read durations.
 
-## Share state accross all controllers
+## Share state across all controllers
 
 The next step will be to share the state (limits, load-balancer-data, ...) across all controllers.
 Redis could be a good solution as well. Even if we don't use it as cache, it could be good to investigate, if we can use it to share the state of the controller.
