@@ -43,3 +43,4 @@ Another good idea here would be a combination of a redis cache and an in-memory-
 
 The next step will be to share the state (limits, load-balancer-data, ...) across all controllers.
 Redis could be a good solution as well. Even if we don't use it as cache, it could be good to investigate, if we can use it to share the state of the controller.
+Another good idea would be looking at sharing the state with akka actors.
