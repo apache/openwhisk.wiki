@@ -25,19 +25,30 @@ To reach the main purpose, we will add the possibility to deploy additional cont
 Hot-standby controllers will only be used, when the first controller crashes.
 The benefit of this solution is, that the additional controllers will not be used, so they have no data in cache until the main controller crashes.
 The main changes in this step are that tids that are generated are unique (system wide), that the controller gets an index and that additional controllers are deployed, if multiple controllers are defined within ansible.
-I already opened a PR with these changes: https://github.com/apache/incubator-openwhisk/pull/2205
+I already opened a PR with these changes: https://github.com/apache/incubator-openwhisk/pull/2205 (which is already merged)
 
-In this solution will be still the risk, that controller0 is not reachable by nginx, because of network hiccups. Then there will be the risk, that controller1 is used and that the cache is not consistent across both computers, after switching back to the active controller.
+In this solution will be still the risk, that controller0 is not reachable by nginx, because of network hiccups. Then there will be the risk, that controller1 is used and that the cache is not consistent across both controllers, after switching back to the active controller.
 But I think the benefit of having a fallback if the first controller crashes is bigger, because it avoids downtimes.
 
 ## Share cache across controllers
 
-The next step will be, to evaluate how to share the cache across all controllers.
-The first thing I will try, will be using redis.
-Redis would be a great solution for us, because api-gw and some providers use it as well.
-But we have to evaluate, if it is fast enough and if it can handle enough load.
+One solution would be to disable the cache. But this would generate a high load against CouchDB.
+The second solution is to use Redis as cache. But if Redis is down, we have to make sure, that the controller is still operational. In this case, the latency for the user will be bad again.
+So we want to keep an in-memory cache inside the controller, to be protected against outages against other components.
 
-Another good idea here would be a combination of a redis cache and an in-memory-cache in each controller. These two caches have to be synced. This could increase the cache-read durations.
+If we only have local caches, we need to invalidate them. We could use Kafka, to send an invalidation message.
+
+My suggestion is to look into the solution with the invalidation with Kafka. Then there is no risk of cache inconsistency anymore.
+This has the disadvantage, that each controller needs to get its entity from CouchDB.
+But this disadvantage can be compensated with an additional Redis cache, which is shared for all controllers.
+
+So my suggestion is:
+- each controllers has an in-memory cache, which will be invalidated with Kafka (0 latency)
+- all controllers have an additional shared cache (low latency)
+- if both caches are empty, the database will be used (highest latency)
+
+The first step will be the implementation of the invalidation of the caches.
+The second step will be the implementaion of the shared cache.
 
 ## Share state across all controllers
 
