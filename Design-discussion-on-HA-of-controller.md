@@ -50,8 +50,11 @@ So my suggestion is:
 The first step will be the implementation of the invalidation of the caches.
 The second step will be the implementaion of the shared cache.
 
-## Share state across all controllers
+Shared state across all controllers. 
 
-The next step will be to share the state (limits, load-balancer-data, ...) across all controllers.
-Redis could be a good solution as well. Even if we don't use it as cache, it could be good to investigate, if we can use it to share the state of the controller.
-Another good idea would be looking at sharing the state with akka actors.
+The main goal of the above mentioned shared state is to define user limits, which is considered to be a critical path for system stability. Hence the the first solution with Reddis was considered as non-optimal, due to the fact of a possible outage of the component and additional maintenance overhead (if we use the colocated deployment) or additional cost overhead (if one uses a third party service, e.g. Compose). Based on the above arguments we have voted to make an effort to evaluate the second solution which includes the shared state which is replicated across several Controllers using Akka Distributed Framework. 
+
+So the suggestion is to use lightweight PNCounterMaps including values for activations/triggers:
+* Controllers build up an Akka cluster (based on the gossip protocol)
+* LoadBalancer is looking up the number of activations per namespace/invoker from the Map which is shared across all cluster members
+* The same strategy is valid for the Entitlement provider to calculate throttler limits
