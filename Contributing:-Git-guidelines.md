@@ -46,7 +46,7 @@ _Note_: A hook a locally installed, so if you check out the repository again, yo
 For full documentation on the scancode utility, please reference its README:
 [https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode](https://github.com/apache/incubator-openwhisk-utilities/tree/master/scancode)
 
-## Scala
+### Scala
 
 Scala is formatted using [scalafmt](http://scalameta.org/scalafmt/). Its configuration can be found in [.scalafmt.conf](../.scalafmt.conf). To automatically reformat **changed** Scala files upon commit, add the following to your `pre-commit` hook.
 
