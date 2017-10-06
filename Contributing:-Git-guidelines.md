@@ -48,22 +48,15 @@ For full documentation on the scancode utility, please reference its README:
 
 ### Scala
 
-Scala is formatted using [scalafmt](http://scalameta.org/scalafmt/). Its configuration can be found in [.scalafmt.conf](../.scalafmt.conf). To automatically reformat **changed** Scala files upon commit, add the following to your `pre-commit` hook.
+Scala is formatted using [scalafmt](http://scalameta.org/scalafmt/). Its configuration can be found in [.scalafmt.conf](https://github.com/apache/incubator-openwhisk/tree/master/.scalafmt.conf). To automatically reformat changed Scala files upon commit, you can use
+the `git pre-commit` hook scripts in [tools/git](https://github.com/apache/incubator-openwhisk/tree/master/tools/git). Follow the instructions
+in the [README](https://github.com/apache/incubator-openwhisk/blob/master/tools/git/README.md).
 
-```bash
-#!/bin/sh
+For example, add the following to your `git pre-commit` hook:
 
-# determine openwhisk base directory
-root="$(git rev-parse --show-toplevel)"
-
-git diff --name-only --cached | grep '\.scala'
-if [ "$?" -eq 0 ]; then
-    # reformat scala code iff a scala file changed
-    $root/gradlew scalafmtAll
-fi
-
-# readd all staged files
-git add "$(git diff --name-only --cached)"
+```
+# -- Code formatting --
+/path/to/incubator-openwhisk/tools/git/pre-commit-scalafmt-native.sh
 ```
 
 ## Work with forks
