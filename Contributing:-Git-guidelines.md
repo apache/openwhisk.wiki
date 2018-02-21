@@ -36,7 +36,10 @@ It is worth adding a Git [pre-commit hook](https://git-scm.com/book/en/v2/Custom
 ```bash
 $ cat /path/to/openwhisk/.git/hooks/pre-commit
 #!/usr/bin/env bash
-python /path/to/incubator-openwhisk-utilities/scancode/scanCode.py .
+
+# determine openwhisk base directory
+root="$(git rev-parse --show-toplevel)"
+python /path/to/incubator-openwhisk-utilities/scancode/scanCode.py . --config $root/tools/
 ```
 
 _Note_: A hook a locally installed, so if you check out the repository again, you will need to reinstall it.
@@ -258,4 +261,3 @@ Merging pull requests is primarily a mechanical process. Before merging, confirm
 
     Now the pull request has been merged. GitHub may not have closed it automatically, though, as the commits have new hashes. You can close it manually and make a note that the commits are in master, with different hashes.
     
-
