@@ -16,8 +16,8 @@ Use this web page to request access
 
 ## Contributing
 
-* [CONTRIBUTING.md](https://github.com/apache/openwhisk/blob/master/CONTRIBUTING.md)
-* [Git-guidelines](https://github.com/apache/openwhisk/wiki/Contributing:-Git-guidelines)
+Each repository includes a CONTRIBUTING.md file that includes the project's guidelines; for example here is a link to the CONTRIBUTING.md file within the projects core repository:
+* [https://github.com/apache/openwhisk/blob/master/CONTRIBUTING.md](https://github.com/apache/openwhisk/blob/master/CONTRIBUTING.md)
 
 ## Design Proposals
 Please submit any ideas or proposals to our developer mailing list:
