@@ -22,6 +22,6 @@ Please submit any ideas or proposals to our developer mailing list:
 Be sure to also add the prefix "[DISCUSS]" to the subject line of your proposal
 
 ## Apache Software Foundation (ASF)
-OpenWhisk is a project of the Apache Software Foundation (ASF) and follows all its policies and procedures community governance.
+OpenWhisk is a project of the Apache Software Foundation (ASF) and follows all its policies and procedures for community participation and governance.
 
 
