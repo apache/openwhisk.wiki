@@ -16,7 +16,7 @@ Use this web page to request access
 
 ## Contributing
 
-Each repository includes a CONTRIBUTING.md file that includes the project's guidelines along with any additional specifics for that given subporject; for example here is a link to the CONTRIBUTING.md file for the core repository:
+Each repository includes a _CONTRIBUTING.md_ file that includes the project's guidelines along with any additional specifics for that given subporject; for example, here is a link to the CONTRIBUTING.md file for the core repository:
 * [https://github.com/apache/openwhisk/blob/master/CONTRIBUTING.md](https://github.com/apache/openwhisk/blob/master/CONTRIBUTING.md)
 
 ## Design Proposals
