@@ -4,7 +4,7 @@ To find about the project itself along with all your options for communicating w
 
 # Communication
 
-In all project communications please follow our [Code of Conduct](https://github.com/openwhisk/openwhisk/wiki/Code-of-Conduct)
+In all project communications please follow the Apache [Code of Conduct](https://www.apache.org/foundation/policies/conduct.html)
 
 ## Slack
 
